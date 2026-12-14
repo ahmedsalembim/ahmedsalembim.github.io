@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23101014'/%3E%3Ctext x='16' y='21' font-family='Helvetica,Arial' font-size='13' fill='%23fff' text-anchor='middle'%3EAS%3C/text%3E%3C/svg%3E">
+<title>Ahmed Salem — BIM Architect, Cairo</title>
+<meta name="description" content="Ahmed Salem, BIM Architect in Cairo. Architectural and interior Revit modelling, technical drawings and municipal-approval sets. Selected work: Al Ansari Residential Building, Motor City, Dubai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className="js";</script>
+<style>
+  :root{
+    --ink:#14141a;
+    --muted:#63636b;
+    --faint:#9a979e;
+    --line:#e7e3db;
+    --surface:#f3f0ea;
+    --dark:#101014;
+    --accent:#a8562a;
+    --max:1240px;
+    --pad:clamp(20px,4vw,44px);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:#fff;color:var(--ink);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+  section,header.hero{scroll-margin-top:0}
+section{scroll-margin-top:92px}
+
+  /* ---------- nav ---------- */
+  nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .35s ease,border-color .35s ease,color .35s ease;border-bottom:1px solid transparent}
+  nav .inner{max-width:var(--max);margin:0 auto;padding:18px var(--pad);display:flex;align-items:center;justify-content:space-between;gap:20px}
+  nav .brand{font-size:15px;font-weight:600;letter-spacing:-.01em}
+  nav .links{display:flex;align-items:center;gap:clamp(14px,2.4vw,32px);font-size:14px}
+  nav .links a{opacity:.72;transition:opacity .2s}
+  nav .links a:hover{opacity:1}
+  nav .cv{border:1px solid currentColor;border-radius:999px;padding:7px 15px;font-size:13px;opacity:1}
+  nav .cv:hover{background:currentColor}
+  nav .cv:hover span{color:#fff}
+  nav .cv span{transition:color .2s}
+  nav.top{color:#fff}
+  nav.top .cv:hover{background:#fff;color:var(--dark)}
+  nav.top .cv:hover span{color:var(--dark)}
+  nav.scrolled{background:rgba(255,255,255,.96);backdrop-filter:saturate(180%) blur(14px);color:var(--ink);border-bottom-color:var(--line)}
+  nav.scrolled .cv:hover{background:var(--ink);color:#fff}
+  nav.scrolled .cv:hover span{color:#fff}
+
+  /* ---------- hero ---------- */
+  .hero{background:var(--dark);color:#fff;padding:clamp(132px,15vh,180px) 0 clamp(50px,7vw,90px)}
+  .hero .grid{display:grid;grid-template-columns:1.02fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#c9a68d;margin:0 0 22px}
+  h1{font-size:clamp(2.4rem,4.2vw,3.6rem);line-height:1.02;letter-spacing:-.035em;font-weight:600;margin:0 0 26px}
+  .hero p.sub{color:#b9b7bd;font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.65;margin:0 0 34px;max-width:46ch}
+  .cta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+  .btn{display:inline-block;padding:13px 24px;border-radius:999px;font-size:14px;font-weight:500;border:1px solid rgba(255,255,255,.35);transition:background .25s,color .25s,border-color .25s}
+  .btn:hover{background:#fff;color:var(--dark);border-color:#fff}
+  .btn.ghost{border-color:transparent;color:#b9b7bd}
+  .btn.ghost:hover{background:transparent;color:#fff}
+  .hero figure{margin:0}
+  .hero .shot{background:#fff;padding:10px;border-radius:3px;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+  .hero .shot img{width:100%}
+  .hero figcaption{margin-top:16px;font-size:13px;line-height:1.55;color:#8d8b92;max-width:46ch}
+  .hero figcaption b{display:block;color:#fff;font-weight:500;margin-bottom:3px}
+
+  /* ---------- index ---------- */
+  .index{border-bottom:1px solid var(--line)}
+  .index a{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(14px,3vw,40px);align-items:baseline;padding:26px 0;border-top:1px solid var(--line);transition:padding .25s,color .25s}
+  .index a:first-child{border-top:none}
+  .index a:hover{padding-left:10px;color:var(--accent)}
+  .index .n{font-size:12px;color:var(--faint);letter-spacing:.1em}
+  .index .t{font-size:clamp(1.05rem,2vw,1.45rem);letter-spacing:-.015em;font-weight:500}
+  .index .k{font-size:13px;color:var(--faint)}
+
+  /* ---------- section head ---------- */
+  .shead{display:grid;grid-template-columns:200px 1fr;gap:clamp(20px,4vw,56px);padding:clamp(64px,9vw,120px) 0 clamp(28px,4vw,44px)}
+  .shead .label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);padding-top:6px}
+  .shead h2{font-size:clamp(1.7rem,3.2vw,2.6rem);line-height:1.1;letter-spacing:-.025em;font-weight:600;margin:0 0 12px}
+  .meta{font-size:14px;color:var(--muted);margin:0}
+  .desc{color:var(--muted);max-width:62ch;margin:20px 0 0;font-size:16px}
+
+  /* ---------- project blocks ---------- */
+  .band{background:var(--surface);padding:clamp(18px,3.2vw,46px) 0}
+  .band .inner{max-width:1600px;margin:0 auto;padding:0 clamp(12px,2vw,32px)}
+  .band figure{margin:0}
+  .band img{width:100%;box-shadow:0 24px 60px rgba(20,20,26,.10)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.6vw,34px);padding:clamp(24px,4vw,52px) 0}
+  .card{background:var(--surface);border-radius:4px;padding:clamp(12px,1.6vw,20px);transition:transform .4s cubic-bezier(.2,.7,.3,1),box-shadow .4s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 26px 50px rgba(20,20,26,.10)}
+  .card .imgwrap{overflow:hidden;background:#fff}
+  .card img{width:100%;transition:transform .7s cubic-bezier(.2,.7,.3,1)}
+  .card:hover img{transform:scale(1.02)}
+  figcaption{margin-top:14px;font-size:13.5px;line-height:1.5;color:var(--faint);max-width:70ch}
+  figcaption b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px;font-size:14px}
+  .band figcaption{max-width:var(--max);margin:16px auto 0;padding:0 clamp(2px,1vw,6px)}
+  .proj-end{height:clamp(40px,6vw,90px)}
+
+  /* ---------- about ---------- */
+  .about{padding:clamp(20px,3vw,40px) 0 clamp(60px,8vw,110px)}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,60px);margin:0}
+  .facts div{padding:16px 0;border-top:1px solid var(--line)}
+  .facts dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:5px}
+  .facts dd{margin:0;font-size:15px;color:var(--ink)}
+
+  /* ---------- experience ---------- */
+  .exp{padding:0 0 clamp(60px,8vw,110px)}
+  .exp .items{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px) clamp(28px,5vw,64px)}
+  .exp h3{font-size:15px;font-weight:600;margin:0 0 6px}
+  .exp p{margin:0;font-size:15px;color:var(--muted)}
+  .exp p.when{font-size:13px;color:var(--faint);margin-bottom:6px}
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--dark);color:#fff;padding:clamp(70px,10vw,140px) 0 clamp(50px,7vw,90px)}
+  .contact .label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#7d7b84;margin:0 0 24px}
+  .contact h2{font-size:clamp(2rem,4vw,3.4rem);line-height:1.05;letter-spacing:-.03em;font-weight:600;margin:0 0 34px;max-width:22ch}
+  .contact .row{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:center;font-size:16px;margin-bottom:34px}
+  .contact a{border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:2px;transition:border-color .2s}
+  .contact a:hover{border-color:#fff}
+  .contact .btn{border-color:rgba(255,255,255,.4)}
+  footer{background:var(--dark);color:#6c6a72;font-size:13px;padding:0 0 34px}
+  footer .inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding-top:22px}
+
+  /* ---------- reveal ---------- */
+  .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}
+  .js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+    .card,.card img{transition:none}
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width:900px){
+    .hero .grid{grid-template-columns:1fr;gap:36px}
+    .shead{grid-template-columns:1fr;gap:12px}
+    .shead .label{padding-top:0}
+    .facts,.exp .items{grid-template-columns:1fr}
+  }
+  @media (max-width:720px){
+    nav .links a:not(.cv){display:none}
+    .grid2{grid-template-columns:1fr}
+    .index .k{display:none}
+    .index a{grid-template-columns:auto 1fr}
+    body{font-size:16px}
+  }
+</style>
+</head>
+<body>
+
+<nav id="nav" class="top">
+  <div class="inner">
+    <a class="brand" href="#top">Ahmed Salem</a>
+    <div class="links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="cv" href="Ahmed-Salem-CV-BIM-Architect.pdf" download><span>Download CV</span></a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="eyebrow">BIM Architect — Cairo, Egypt</p>
+        <h1>I build the model, then the drawings that come out of it.</h1>
+        <p class="sub">Nearly three years as a BIM Architect at API | Architecture &amp; Planning Group in Cairo, working in Autodesk Revit on architectural and interior models and the technical drawings issued from them.</p>
+        <div class="cta">
+          <a class="btn" href="#work">View selected work</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <figure>
+        <div class="shot">
+          <a href="hero.jpg" target="_blank" rel="noopener"><img src="hero.jpg" width="900" height="700" alt="Revit 3D view of a residential tower with its retail podium"></a>
+        </div>
+        <figcaption><b>Al Ansari Residential Building, Motor City, Dubai</b>Revit 3D view of the tower and its first-floor retail podium. Model, views and drawings by me.</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<div class="index">
+  <div class="wrap">
+    <a href="#p1"><span class="n">01</span><span class="t">Al Ansari Residential Building</span><span class="k">Motor City, Dubai</span></a>
+    <a href="#p2"><span class="n">02</span><span class="t">Mosque — architectural BIM model</span><span class="k">Revit modelling</span></a>
+    <a href="#p3"><span class="n">03</span><span class="t">Modern School — drawing set</span><span class="k">Training project</span></a>
+  </div>
+</div>
+
+<main id="work">
+
+  <!-- 01 -->
+  <section id="p1">
+    <div class="wrap">
+      <div class="shead reveal">
+        <div class="label">01 — Selected work</div>
+        <div>
+          <h2>Al Ansari Residential Building (RPM Tower)</h2>
+          <p class="meta">Motor City, Dubai, UAE &nbsp;·&nbsp; Residential, 2B + G + 10 + roof &nbsp;·&nbsp; Role: architectural modelling and working drawings</p>
+          <p class="desc">I built and maintain the architectural Revit model of the tower: thirteen levels with grids, key plans and legends, apartment floors and a first-floor podium with retail and gym. The municipal-approval set was produced from that model — general floor plans, four general elevations, building sections and 3D sections, issued on title-blocked sheets within a 95-sheet series. Linked models across disciplines are coordinated to keep the model aligned.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="band">
+      <div class="inner">
+        <figure class="reveal">
+          <a href="ansari-elevations.jpg" target="_blank" rel="noopener"><img src="ansari-elevations.jpg" width="1500" height="765" loading="lazy" alt="General elevations sheet: four elevations of the residential tower with a perspective and aerial"></a>
+        </figure>
+      </div>
+      <div class="wrap"><figcaption class="reveal"><b>General elevations</b>Four elevations taken from the architectural model, with a perspective and aerial for reference. Part of the municipal-approval set; drawings by me.</figcaption></div>
+    </div>
+
+    <div class="wrap">
+      <div class="grid2">
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="ansari-plans.jpg" target="_blank" rel="noopener"><img src="ansari-plans.jpg" width="1500" height="765" loading="lazy" alt="Typical floor and roof plans sheet"></a></div>
+          <figcaption><b>Typical floor and roof plans</b>Plans cut from the model and annotated for issue, including the roof and the apartment floor layout. Drawings by me.</figcaption>
+        </figure>
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="ansari-firstfloor.jpg" target="_blank" rel="noopener"><img src="ansari-firstfloor.jpg" width="1500" height="765" loading="lazy" alt="First floor plan, podium level, with retail units and landscaping"></a></div>
+          <figcaption><b>First floor plan, podium level</b>The podium floor with its retail units, gym and landscape areas, cut from the model. Drawing by me.</figcaption>
+        </figure>
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="ansari-basement.jpg" target="_blank" rel="noopener"><img src="ansari-basement.jpg" width="1500" height="765" loading="lazy" alt="General upper and lower basement floor plans"></a></div>
+          <figcaption><b>Basement plans</b>Upper and lower basement floor plans with parking layouts and cores. Drawings by me.</figcaption>
+        </figure>
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="ansari-sections.jpg" target="_blank" rel="noopener"><img src="ansari-sections.jpg" width="1500" height="765" loading="lazy" alt="Building sections sheet, section AA and BB"></a></div>
+          <figcaption><b>Building sections</b>Sections cut through the tower and podium for the approval set. Sections drawn by me.</figcaption>
+        </figure>
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="ansari-details.jpg" target="_blank" rel="noopener"><img src="ansari-details.jpg" width="1500" height="765" loading="lazy" alt="Facade and tower details sheet with wall sections and junctions"></a></div>
+          <figcaption><b>Facade and tower details</b>Wall sections and facade junctions detailed from the model for the approval set. Details drawn by me.</figcaption>
+        </figure>
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="ansari-doors.jpg" target="_blank" rel="noopener"><img src="ansari-doors.jpg" width="1500" height="765" loading="lazy" alt="Door and window types sheet with aluminium door and window details"></a></div>
+          <figcaption><b>Door and window types</b>Aluminium door and window types with their elevations and sections. Details drawn by me.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="band">
+      <div class="inner">
+        <figure class="reveal">
+          <a href="ansari-schedules.jpg" target="_blank" rel="noopener"><img src="ansari-schedules.jpg" width="1500" height="765" loading="lazy" alt="Schedules sheet with door, window and material schedules"></a>
+        </figure>
+      </div>
+      <div class="wrap"><figcaption class="reveal"><b>Schedules</b>Door, window and material schedules built from the model's data as part of the drawing set. Schedules by me.</figcaption></div>
+    </div>
+    <div class="proj-end"></div>
+  </section>
+
+  <!-- 02 -->
+  <section id="p2">
+    <div class="wrap">
+      <div class="shead reveal">
+        <div class="label">02 — Selected work</div>
+        <div>
+          <h2>Mosque — architectural BIM model</h2>
+          <p class="meta">Autodesk Revit &nbsp;·&nbsp; Role: modelling</p>
+          <p class="desc">An architectural BIM model of a mosque, built in Autodesk Revit: walls and partitions, floors, doors and windows, the entrance and architectural features, roof and parapet elements. The model was built for 3D visualisation and for the architectural information behind it.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="band">
+      <div class="inner">
+        <figure class="reveal">
+          <a href="mosque-model.jpg" target="_blank" rel="noopener"><img src="mosque-model.jpg" width="1500" height="829" loading="lazy" alt="Four Revit isometric views of a mosque model"></a>
+        </figure>
+      </div>
+      <div class="wrap"><figcaption class="reveal"><b>Revit model views</b>Four isometric views of the mosque model, showing the massing, the minaret and the entrance arcade. Modelling by me.</figcaption></div>
+    </div>
+
+    <div class="wrap">
+      <div class="grid2">
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="mosque-view-a.jpg" target="_blank" rel="noopener"><img src="mosque-view-a.jpg" width="1200" height="683" loading="lazy" alt="Revit isometric view of the mosque from the entrance side"></a></div>
+          <figcaption><b>Entrance side</b>Isometric view from the entrance, with the minaret and the arcade. Modelling by me.</figcaption>
+        </figure>
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="mosque-view-b.jpg" target="_blank" rel="noopener"><img src="mosque-view-b.jpg" width="1200" height="697" loading="lazy" alt="Revit isometric view of the mosque from the rear corner"></a></div>
+          <figcaption><b>Rear corner</b>Isometric view from the rear corner, showing the roof, parapet and service volumes. Modelling by me.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="proj-end"></div>
+  </section>
+
+  <!-- 03 -->
+  <section id="p3">
+    <div class="wrap">
+      <div class="shead reveal">
+        <div class="label">03 — Training project</div>
+        <div>
+          <h2>Modern School — Revit drawing set</h2>
+          <p class="meta">Course work, Otrujjah platform &nbsp;·&nbsp; Role: modelling and drawing production</p>
+          <p class="desc">A complete drawing set produced as course work while training in Revit: a cover sheet, elevations, sections and details, ground floor plans, a site plan and schedules for a school building. Kept here as a record of the drawing work, not as a built project.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="band">
+      <div class="inner">
+        <figure class="reveal">
+          <a href="school-cover.jpg" target="_blank" rel="noopener"><img src="school-cover.jpg" width="1300" height="976" loading="lazy" alt="School cover sheet with a 3D view of the building and a drawing index"></a>
+        </figure>
+      </div>
+      <div class="wrap"><figcaption class="reveal"><b>Cover sheet</b>The school model on its title-blocked cover sheet with the drawing index. Course work drawn by me.</figcaption></div>
+    </div>
+
+    <div class="wrap">
+      <div class="grid2">
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="school-elevations.jpg" target="_blank" rel="noopener"><img src="school-elevations.jpg" width="1300" height="865" loading="lazy" alt="School front and rear elevation drawings"></a></div>
+          <figcaption><b>Elevations</b>Front and rear elevations cut from the model. Course work drawn by me.</figcaption>
+        </figure>
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="school-sections.jpg" target="_blank" rel="noopener"><img src="school-sections.jpg" width="1300" height="865" loading="lazy" alt="School sections and details sheet"></a></div>
+          <figcaption><b>Sections and details</b>Wall section and a section through the stair, with the window and door details. Course work drawn by me.</figcaption>
+        </figure>
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="school-plan1.jpg" target="_blank" rel="noopener"><img src="school-plan1.jpg" width="1300" height="865" loading="lazy" alt="Ground floor block-work plan, part 1"></a></div>
+          <figcaption><b>Ground floor block-work plan, part 1</b>First half of the ground floor block-work plan with the room block counts. Course work drawn by me.</figcaption>
+        </figure>
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="school-plan2.jpg" target="_blank" rel="noopener"><img src="school-plan2.jpg" width="1300" height="865" loading="lazy" alt="Ground floor block-work plan, part 2"></a></div>
+          <figcaption><b>Ground floor block-work plan, part 2</b>Second half of the same plan, covering the remaining rooms and cores. Course work drawn by me.</figcaption>
+        </figure>
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="school-siteplan.jpg" target="_blank" rel="noopener"><img src="school-siteplan.jpg" width="1300" height="865" loading="lazy" alt="School site plan drawing"></a></div>
+          <figcaption><b>Site plan</b>The building on its site, with the surrounding plot and levels. Course work drawn by me.</figcaption>
+        </figure>
+        <figure class="card reveal">
+          <div class="imgwrap"><a href="school-schedules.jpg" target="_blank" rel="noopener"><img src="school-schedules.jpg" width="1300" height="865" loading="lazy" alt="School schedules sheet with block counts, plaster and floor finishes"></a></div>
+          <figcaption><b>Schedules</b>Block counts, plaster and floor finish take-offs from the model. Course work produced by me.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="proj-end"></div>
+  </section>
+</main>
+
+<section id="about">
+  <div class="wrap">
+    <div class="shead reveal">
+      <div class="label">About</div>
+      <div>
+        <h2>Architectural and interior BIM, from model to issued drawing.</h2>
+        <p class="desc">My main project is a residential tower in Motor City, Dubai, where I built the architectural model and produced its municipal-approval drawing set. Outside the office I take on freelance modelling and drawing-production work, and I keep training in Revit.</p>
+      </div>
+    </div>
+    <div class="about">
+      <div class="wrap" style="padding:0">
+        <dl class="facts reveal">
+          <div><dt>Modelling</dt><dd>Autodesk Revit — architectural and interior models, families, worksharing on a central model</dd></div>
+          <div><dt>Drawing production</dt><dd>AutoCAD, Revit sheets and schedules, quantity take-off</dd></div>
+          <div><dt>Coordination</dt><dd>Navisworks — linked model coordination and clash detection</dd></div>
+          <div><dt>Scripting</dt><dd>Dynamo</dd></div>
+          <div><dt>Visualisation</dt><dd>Enscape, Lumion, V-Ray</dd></div>
+          <div><dt>Practice</dt><dd>LOD, BIM Execution Plan (BEP), landscape modelling at design stage</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="exp">
+  <div class="wrap">
+    <div class="shead reveal">
+      <div class="label">Experience and education</div>
+      <div>
+        <h2>Where the work has been done.</h2>
+      </div>
+    </div>
+    <div class="items reveal">
+      <div>
+        <h3>API | Architecture &amp; Planning Group, Cairo</h3>
+        <p class="when">BIM Architect, June 2024 – present</p>
+        <p>Architectural and interior Revit modelling, technical drawings, and the municipal-approval set for the Al Ansari tower.</p>
+      </div>
+      <div>
+        <h3>Freelance BIM work</h3>
+        <p class="when">January 2024 – present</p>
+        <p>Modelling and drawing-production support on project-based assignments.</p>
+      </div>
+      <div>
+        <h3>New Cairo Academy</h3>
+        <p class="when">2019 – 2024</p>
+        <p>Bachelor of Applied Arts, Interior Design &amp; Furniture.</p>
+      </div>
+      <div>
+        <h3>Training</h3>
+        <p class="when">Ongoing</p>
+        <p>Advanced BIM training with a Revit focus; courses through Otrujjah and Niqat; company training at CMP and Knauf.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="label reveal">Contact</p>
+    <h2 class="reveal">Available for BIM modelling and drawing production.</h2>
+    <div class="row reveal">
+      <a href="mailto:ahmedsaalemm93@gmail.com">ahmedsaalemm93@gmail.com</a>
+      <a href="tel:+201203084213">+20 120 308 4213</a>
+      <a href="https://www.linkedin.com/in/ahmed-salem-00549a280">LinkedIn</a>
+      <a href="https://www.behance.net/salemmohamed12">Behance</a>
+    </div>
+    <a class="btn reveal" href="Ahmed-Salem-CV-BIM-Architect.pdf" download>Download CV (PDF)</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="inner">
+      <span>Ahmed Salem — Cairo, Egypt</span>
+      <span>BIM Architect</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var nav = document.getElementById('nav');
+    function onScroll(){
+      if (window.scrollY > 60){ nav.classList.add('scrolled'); nav.classList.remove('top'); }
+      else { nav.classList.remove('scrolled'); nav.classList.add('top'); }
+    }
+    onScroll();
+    window.addEventListener('scroll', onScroll, {passive:true});
+
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(el){ el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.05});
+    els.forEach(function(el){ io.observe(el); });
+    // fail-safe: never leave content hidden if the observer never fires
+    setTimeout(function(){ els.forEach(function(el){ el.classList.add('in'); }); }, 2000);
+  })();
+</script>
+</body>
+</html>
